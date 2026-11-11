@@ -4,3 +4,8 @@ langchain-openai
 langchain-groq
 python-dotenv
 langchain-google-genai
+ipykernel
+litellm
+fastapi     # internally used by litellm for LiteLLM in-memory caching
+soundfile   # internally used by litellm for audio/proxy handlers---
+langchain-litellm
