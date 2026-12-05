@@ -1,15 +1,6 @@
 # LLM Gateway
 
-Notebook implementation (`LLM_Gateways/1-LLM_Gateways.ipynb`) building a unified LLM gateway with **LiteLLM** and **LangChain**.
+Built an LLM gateway using LiteLLM and LangChain to call OpenAI, Gemini, and Groq through a single interface instead of managing separate SDKs for each provider.
 
-## Covered in Repo
-- Unified `completion()` calls across OpenAI, Google Gemini, and Groq
-- Automatic provider fallbacks and per-call cost tracking (`completion_cost`)
-- In-memory response caching (`litellm.caching.Cache`)
-- `LiteLLM Router` with multi-key load balancing (`least-busy` and latency-based routing)
-- `ChatLiteLLM` + LangChain (`ChatPromptTemplate`, `StrOutputParser`) task-aware router demo
+It covers automatic model fallbacks when a provider fails, per-call token cost tracking, in-memory query caching, and multi-key load balancing (`least-busy` and latency-based routing). Also includes a small LangChain router demo that picks different models depending on the user's query type.
 
-## Setup
-```bash
-uv sync   # or: pip install -r requirements.txt
-```
